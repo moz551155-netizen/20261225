@@ -1,0 +1,8 @@
+{
+  "liveServer.settings.root": "/",
+  "liveServer.settings.donotShowInfoMsg": true,
+  "files.encoding": "utf8",
+  "editor.tabSize": 2,
+  "editor.wordWrap": "off",
+  "files.exclude": { "**/.DS_Store": true }
+}
